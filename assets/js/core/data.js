@@ -1,0 +1,1 @@
+let cache;export async function apps(){if(cache)return cache;const r=await fetch(new URL('../../data/apps.json',import.meta.url));if(!r.ok)throw Error('Каталог недоступен');cache=await r.json();return cache}export const categories=['Все','Банки','Соцсети','ИИ','Сервисы','Развлечения']
