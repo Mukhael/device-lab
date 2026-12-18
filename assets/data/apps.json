@@ -79,7 +79,8 @@
     "category": "Сервисы",
     "description": "Утилита подключения",
     "domain": "happ.app",
-    "icon": "H"
+    "icon": "H",
+    "logo": "happ-logo.webp"
   },
   {
     "id": "ivi",
