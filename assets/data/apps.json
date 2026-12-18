@@ -153,7 +153,8 @@
     "category": "Сервисы",
     "description": "Билеты и поездки",
     "domain": "rzd.ru",
-    "icon": "🚆"
+    "icon": "🚆",
+    "logo": "rzd-logo.webp"
   },
   {
     "id": "rutube",
