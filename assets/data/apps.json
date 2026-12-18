@@ -45,7 +45,8 @@
     "category": "Сервисы",
     "description": "Заправки и бонусы",
     "domain": "gazprom-neft.ru",
-    "icon": "⛽"
+    "icon": "⛽",
+    "logo": "gazpromneft-logo.webp"
   },
   {
     "id": "lukoilazs",
