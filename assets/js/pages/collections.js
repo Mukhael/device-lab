@@ -1,0 +1,1 @@
+import{shell}from'../components/shell.js';import{apps,categories}from'../core/data.js';shell();apps().then(list=>{document.querySelector('[data-collections]').innerHTML=categories.filter(c=>c!=='Все').map(c=>'<a class="category-tile" href="./catalog.html"><strong>'+c+'</strong><span>'+list.filter(a=>a.category===c).length+' приложений · Смотреть каталог →</span></a>').join('')})

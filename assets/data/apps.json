@@ -1,0 +1,282 @@
+[
+  {
+    "id": "2gis",
+    "name": "2ГИС",
+    "category": "Сервисы",
+    "description": "Карты, маршруты и места",
+    "domain": "2gis.ru",
+    "icon": "🗺️"
+  },
+  {
+    "id": "tbank",
+    "name": "Т-Банк",
+    "category": "Банки",
+    "description": "Банк и платежи",
+    "domain": "tbank.ru",
+    "icon": "🟡"
+  },
+  {
+    "id": "alfa",
+    "name": "Альфа-Банк",
+    "category": "Банки",
+    "description": "Банковское приложение",
+    "domain": "alfabank.ru",
+    "icon": "🔴"
+  },
+  {
+    "id": "auchan",
+    "name": "Ашан",
+    "category": "Сервисы",
+    "description": "Покупки и скидки",
+    "domain": "auchan.ru",
+    "icon": "🛒"
+  },
+  {
+    "id": "avito",
+    "name": "Авито",
+    "category": "Сервисы",
+    "description": "Объявления и покупки",
+    "domain": "avito.ru",
+    "icon": "🛍️"
+  },
+  {
+    "id": "gazpromazs",
+    "name": "АЗС Газпромнефть",
+    "category": "Сервисы",
+    "description": "Заправки и бонусы",
+    "domain": "gazprom-neft.ru",
+    "icon": "⛽"
+  },
+  {
+    "id": "lukoilazs",
+    "name": "АЗС Лукойл",
+    "category": "Сервисы",
+    "description": "Заправки и бонусы",
+    "domain": "lukoil.ru",
+    "icon": "⛽"
+  },
+  {
+    "id": "beeline",
+    "name": "Билайн",
+    "category": "Сервисы",
+    "description": "Управление связью",
+    "domain": "beeline.ru",
+    "icon": "📱"
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "category": "ИИ",
+    "description": "ИИ-помощник",
+    "domain": "chatgpt.com",
+    "icon": "✨"
+  },
+  {
+    "id": "happ",
+    "name": "Happ",
+    "category": "Сервисы",
+    "description": "Утилита подключения",
+    "domain": "happ.app",
+    "icon": "H"
+  },
+  {
+    "id": "ivi",
+    "name": "Иви",
+    "category": "Развлечения",
+    "description": "Фильмы и сериалы",
+    "domain": "ivi.ru",
+    "icon": "🍿"
+  },
+  {
+    "id": "lenta",
+    "name": "Лента",
+    "category": "Сервисы",
+    "description": "Магазин и покупки",
+    "domain": "lenta.com",
+    "icon": "🛒"
+  },
+  {
+    "id": "mailru",
+    "name": "Mail.ru",
+    "category": "Соцсети",
+    "description": "Почта и сервисы",
+    "domain": "mail.ru",
+    "icon": "📧"
+  },
+  {
+    "id": "max",
+    "name": "MAX",
+    "category": "Соцсети",
+    "description": "Мессенджер",
+    "domain": "max.ru",
+    "icon": "💬"
+  },
+  {
+    "id": "ok",
+    "name": "Одноклассники",
+    "category": "Соцсети",
+    "description": "Социальная сеть",
+    "domain": "ok.ru",
+    "icon": "🟠"
+  },
+  {
+    "id": "okko",
+    "name": "Okko",
+    "category": "Развлечения",
+    "description": "Фильмы и сериалы",
+    "domain": "okko.tv",
+    "icon": "🎬"
+  },
+  {
+    "id": "ozonbank",
+    "name": "Ozon Банк",
+    "category": "Банки",
+    "description": "Банк и платежи",
+    "domain": "ozon.ru",
+    "icon": "🔵"
+  },
+  {
+    "id": "pochtabank",
+    "name": "Почта Банк",
+    "category": "Банки",
+    "description": "Банковское приложение",
+    "domain": "pochtabank.ru",
+    "icon": "🏦"
+  },
+  {
+    "id": "rzd",
+    "name": "РЖД",
+    "category": "Сервисы",
+    "description": "Билеты и поездки",
+    "domain": "rzd.ru",
+    "icon": "🚆"
+  },
+  {
+    "id": "rutube",
+    "name": "RUTUBE",
+    "category": "Развлечения",
+    "description": "Видео и трансляции",
+    "domain": "rutube.ru",
+    "icon": "▶️"
+  },
+  {
+    "id": "sber",
+    "name": "Сбер",
+    "category": "Банки",
+    "description": "Банковское приложение",
+    "domain": "sber.ru",
+    "icon": "🟢"
+  },
+  {
+    "id": "sberspasibo",
+    "name": "СберСпасибо",
+    "category": "Сервисы",
+    "description": "Бонусы и предложения",
+    "domain": "spasibosberbank.ru",
+    "icon": "🎁"
+  },
+  {
+    "id": "sbpay",
+    "name": "СБПэй",
+    "category": "Банки",
+    "description": "Платежный сервис",
+    "domain": "sbp.nspk.ru",
+    "icon": "💳"
+  },
+  {
+    "id": "sovcom",
+    "name": "Совкомбанк",
+    "category": "Банки",
+    "description": "Банковское приложение",
+    "domain": "sovcombank.ru",
+    "icon": "🏦"
+  },
+  {
+    "id": "tmobile",
+    "name": "Т-Мобайл",
+    "category": "Банки",
+    "description": "Управление SIM-картой",
+    "domain": "tbank.ru",
+    "icon": "📱"
+  },
+  {
+    "id": "youla",
+    "name": "Юла",
+    "category": "Сервисы",
+    "description": "Объявления и покупки",
+    "domain": "youla.ru",
+    "icon": "🟣"
+  },
+  {
+    "id": "vkusnyashki",
+    "name": "Вкусняшки",
+    "category": "Соцсети",
+    "description": "Гуляем вместе",
+    "domain": "artinconcrete.com",
+    "icon": "🐾"
+  },
+  {
+    "id": "vk",
+    "name": "ВКонтакте",
+    "category": "Соцсети",
+    "description": "Социальная сеть",
+    "domain": "vk.com",
+    "icon": "🔵"
+  },
+  {
+    "id": "vkmusic",
+    "name": "VK Музыка",
+    "category": "Развлечения",
+    "description": "Музыка и аудио",
+    "domain": "music.vk.com",
+    "icon": "🎵"
+  },
+  {
+    "id": "vkmail",
+    "name": "VK Почта",
+    "category": "Соцсети",
+    "description": "Электронная почта",
+    "domain": "mail.ru",
+    "icon": "📩"
+  },
+  {
+    "id": "vkvideo",
+    "name": "VK Видео",
+    "category": "Развлечения",
+    "description": "Видео и трансляции",
+    "domain": "vkvideo.ru",
+    "icon": "▶️"
+  },
+  {
+    "id": "vtb",
+    "name": "ВТБ",
+    "category": "Банки",
+    "description": "Банковское приложение",
+    "domain": "vtb.ru",
+    "icon": "🔵"
+  },
+  {
+    "id": "wink",
+    "name": "Wink",
+    "category": "Развлечения",
+    "description": "Фильмы и сериалы",
+    "domain": "wink.ru",
+    "icon": "🎬"
+  },
+  {
+    "id": "yandexpay",
+    "name": "Яндекс Пэй",
+    "category": "Банки",
+    "description": "Платежный сервис",
+    "domain": "pay.yandex.ru",
+    "icon": "🟡"
+  },
+  {
+    "id": "yplaces",
+    "name": "YPlaces",
+    "category": "Сервисы",
+    "description": "Приложение из каталога 5 AVENUE",
+    "domain": "yplaces.ru",
+    "icon": "Y"
+  }
+]
