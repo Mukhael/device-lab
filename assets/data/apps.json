@@ -259,7 +259,8 @@
     "category": "Банки",
     "description": "Банковское приложение",
     "domain": "vtb.ru",
-    "icon": "🔵"
+    "icon": "🔵",
+    "logo": "vtb-logo.webp"
   },
   {
     "id": "wink",
