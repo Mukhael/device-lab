@@ -284,6 +284,7 @@
     "category": "Сервисы",
     "description": "Приложение из каталога 5 AVENUE",
     "domain": "yplaces.ru",
-    "icon": "Y"
+    "icon": "Y",
+    "logo": "yplaces-logo.webp"
   }
 ]
