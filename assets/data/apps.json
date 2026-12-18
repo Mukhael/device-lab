@@ -141,7 +141,8 @@
     "category": "Банки",
     "description": "Банковское приложение",
     "domain": "pochtabank.ru",
-    "icon": "🏦"
+    "icon": "🏦",
+    "logo": "pochtabank-logo.webp"
   },
   {
     "id": "rzd",
