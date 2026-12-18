@@ -54,7 +54,8 @@
     "category": "Сервисы",
     "description": "Заправки и бонусы",
     "domain": "lukoil.ru",
-    "icon": "⛽"
+    "icon": "⛽",
+    "logo": "lukoil-logo.webp"
   },
   {
     "id": "beeline",
